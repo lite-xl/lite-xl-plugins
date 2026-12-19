@@ -595,7 +595,7 @@
       "id": "gitstatus",
       "mod_version": "3",
       "path": "plugins/gitstatus.lua",
-      "version": "0.2"
+      "version": "0.3"
     },
     {
       "description": "Auto-formats the current go file, adds the missing imports and the missing return cases",
