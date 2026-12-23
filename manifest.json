@@ -2512,6 +2512,13 @@
       "version": "0.1"
     },
     {
+      "description": "Check selected background job deadlines and the effect of one retry per job. Select groups like `2x90@150` (jobs x seconds each @ seconds until due).",
+      "id": "worker_deadlines",
+      "mod_version": "3",
+      "path": "plugins/worker_deadlines.lua",
+      "version": "0.1"
+    },
+    {
       "description": "A simple library that provides a web client to fetch, and submit data via HTTP requests.",
       "id": "www",
       "mod_version": "3",
