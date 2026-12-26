@@ -2599,6 +2599,13 @@
       "mod_version": "3",
       "remote": "https://github.com/lite-xl/lite-xl-ide.git:3bb229a5b7ed7028c40bba831b0dd77b06c3e262",
       "version": "0.1"
+    },
+    {
+    "description": "A plugin that allows wakatime to track the time you spend coding.",
+    "id": "wakatime",
+    "mod_version": "3",
+    "remote": "https://github.com/Akshatoff/lite-xl-wakatime.git:0a3f6dff22e20dd6765aa3a41d5ef2a09875e65c",
+    "version": "0.2"
     }
   ],
   "remotes": [
