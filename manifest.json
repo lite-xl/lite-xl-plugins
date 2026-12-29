@@ -16,30 +16,51 @@
     {
       "dependencies": {
         "abyss": {},
+        "ayu-dark": {},
+        "ayu-light": {},
+        "ayu-mirage": {},
+        "bearded-theme-vivid-black": {},
         "betelgeuse": {},
         "c0mfy": {},
+        "catppuccin-frappe": {},
+        "catppuccin-latte": {},
+        "catppuccin-macchiato": {},
+        "catppuccin-mocha": {},
         "cold_lime": {},
         "dracula": {},
         "duorand": {},
         "duotone": {},
         "everforest": {},
+        "everforest_light": {},
+        "flexoki_dark": {},
+        "flexoki_light": {},
+        "focus": {},
         "github": {},
         "github-dark-dimmed": {},
         "github_dark": {},
         "gruvbox_dark": {},
         "gruvbox_light": {},
+        "hackersden": {},
         "jb-fleet": {},
         "jellybeans": {},
+        "justperfect": {},
         "liqube": {},
         "mariana": {},
+        "mobilephone": {},
         "moe": {},
         "monodark": {},
         "monokai": {},
-        "monokai-pro-classic": {},
+        "monokai-classic": {},
+        "monokai-sublime": {},
         "nord": {},
         "onedark": {},
         "only_dark": {},
+        "oxocarbon-dark": {},
+        "oxocarbon-light": {},
+        "peaceful-dayshade": {},
+        "peaceful-nightshade": {},
         "plasma": {},
+        "predawn": {},
         "rose-pine": {},
         "rose-pine-dawn": {},
         "rose-pine-moon": {},
@@ -56,7 +77,7 @@
       "id": "meta_colors",
       "mod_version": "3",
       "type": "meta",
-      "version": "0.1"
+      "version": "0.1.1"
     },
     {
       "dependencies": {
@@ -66,7 +87,6 @@
         "language_autohotkey_v1": {},
         "language_awk": {},
         "language_batch": {},
-        "language_bazel": {},
         "language_bend": {},
         "language_bib": {},
         "language_blade": {},
@@ -85,6 +105,7 @@
         "language_d": {},
         "language_dart": {},
         "language_diff": {},
+        "language_djot": {},
         "language_edp": {},
         "language_ejs": {},
         "language_elixir": {},
@@ -152,8 +173,10 @@
         "language_sh": {},
         "language_ssh_config": {},
         "language_st": {},
+        "language_starlark": {},
         "language_swift": {},
         "language_tal": {},
+        "language_tau": {},
         "language_tcl": {},
         "language_teal": {},
         "language_tex": {},
@@ -163,15 +186,17 @@
         "language_typst": {},
         "language_umka": {},
         "language_v": {},
+        "language_vale": {},
         "language_wren": {},
         "language_yaml": {},
+        "language_yuescript": {},
         "language_zig": {}
       },
       "description": "A metapackage containing all publically accessible language syntaxes.",
       "id": "meta_languages",
       "mod_version": "3",
       "type": "meta",
-      "version": "0.1.20"
+      "version": "0.1.23"
     },
     {
       "description": "Align multiple carets and selections *([clip](https://user-images.githubusercontent.com/2798487/165631951-532f8d24-d596-4dd0-9d21-ff53c71ed32f.mp4))*",
@@ -237,6 +262,14 @@
       "version": "0.2"
     },
     {
+      "description": "Buffers and not tabs for Lite XL",
+      "id": "buffers",
+      "mod_version": "3",
+      "name": "buffers",
+      "remote": "https://codeberg.org/Mandarancio/lite-buffers:5f91642a337c35c9262726d363b1c6f15ba68f57",
+      "version": "0.1.1"
+    },
+    {
       "description": "Provides a build system, messages window, and easily clickable errors. Supports an internal build system, and `make`. *([screenshot](https://raw.githubusercontent.com/adamharrison/lite-xl-ide/main/screenshots/build.png))*",
       "id": "build",
       "mod_version": "3",
@@ -299,9 +332,9 @@
       "description": "Diff library that yields.",
       "id": "coro_diff",
       "mod_version": "3",
-      "remote": "https://github.com/Guldoman/lite-xl-coro_diff:5f7d422cf6f03e958bbc32c714a81fc5aaef6970",
+      "remote": "https://github.com/Guldoman/lite-xl-coro_diff.git:ba097ce3831ae9830eb4027ea1b99b1962b8e3dc",
       "type": "library",
-      "version": "0.1.1"
+      "version": "0.1.2"
     },
     {
       "description": "Customize the caret in the editor",
@@ -322,6 +355,9 @@
       "id": "font_devicons",
       "mod_version": "3",
       "remote": "https://github.com/PerilousBooklet/lite-xl-devicons:e78f2374a1f4de5d0f324af46a07c2f9ffa7ccef",
+      "tags": [
+        "deprecated"
+      ],
       "type": "font",
       "version": "1.0.0"
     },
@@ -330,6 +366,9 @@
       "id": "devicons",
       "mod_version": "3",
       "remote": "https://github.com/PerilousBooklet/lite-xl-devicons:e78f2374a1f4de5d0f324af46a07c2f9ffa7ccef",
+      "tags": [
+        "deprecated"
+      ],
       "version": "1.0.0"
     },
     {
@@ -450,14 +489,15 @@
       "id": "eval",
       "mod_version": "3",
       "path": "plugins/eval.lua",
-      "version": "0.1"
+      "version": "0.2"
     },
     {
-      "description": "Adds Treesitter syntax highlighting support",
+      "description": "🌳 Treesitter support for Lite XL.",
       "id": "evergreen",
       "mod_version": "3",
-      "remote": "https://github.com/TorchedSammy/Evergreen.lxl:e5e6ade897a6316fbe6fc610520d195e27737912",
-      "version": "0.2"
+      "name": "Evergreen.lxl",
+      "remote": "https://github.com/Evergreen-lxl/Evergreen.lxl.git:7856f897c044e86ab93e27a60e9da8f490a47e4e",
+      "version": "0.3.1"
     },
     {
       "description": "Runs selected text through shell command and replaces with result",
@@ -544,8 +584,8 @@
       "description": "formatters for various languages",
       "id": "formatter",
       "mod_version": "3",
-      "remote": "https://github.com/vincens2005/lite-formatters:7e017080a967c01d437e484247a90c1ff52e8ef8",
-      "version": "0.1"
+      "remote": "https://github.com/vincens2005/lite-formatters:f200d29a067693e39775e699d31da4db269b9375",
+      "version": "2"
     },
     {
       "description": "Opens a preview of the current markdown file in a browser window *([screenshot](https://user-images.githubusercontent.com/3920290/82754898-f7394600-9dc7-11ea-8278-2305363ed372.png))* Note: the page content is generated by sending the markdown file to Github's markdown rendering [API](https://docs.github.com/en/rest/markdown?apiVersion=2022-11-28). Requires a [GitHub token](https://docs.github.com/en/rest/markdown/markdown?apiVersion=2022-11-28#render-a-markdown-document-in-raw-mode) being provided",
@@ -573,14 +613,14 @@
       "id": "gitopen",
       "mod_version": "3",
       "path": "plugins/gitopen.lua",
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Displays git branch and insert/delete count in status bar *([screenshot](https://user-images.githubusercontent.com/3920290/81107223-bcea3080-8f0e-11ea-8fc7-d03173f42e33.png))*",
       "id": "gitstatus",
       "mod_version": "3",
       "path": "plugins/gitstatus.lua",
-      "version": "0.2"
+      "version": "0.3"
     },
     {
       "description": "Auto-formats the current go file, adds the missing imports and the missing return cases",
@@ -588,6 +628,14 @@
       "mod_version": "3",
       "path": "plugins/gofmt.lua",
       "version": "0.1"
+    },
+    {
+      "description": "Official Go builds.",
+      "id": "golang",
+      "mod_version": "3",
+      "remote": "https://github.com/lite-xl/lite-xl-lsp-servers.git:443a076fe5741dbd3a8f774c9b577bbf4c58f4e9",
+      "type": "library",
+      "version": "1.24.5"
     },
     {
       "description": "Graphical filepicker using zenity or kdialog.",
@@ -600,9 +648,9 @@
       "description": "Official Haxe builds.",
       "id": "haxe",
       "mod_version": "3",
-      "remote": "https://github.com/lite-xl/lite-xl-lsp-servers:e6ff9c7e14ccb16c919ba4731666ff491a1c3fb3",
+      "remote": "https://github.com/lite-xl/lite-xl-lsp-servers.git:443a076fe5741dbd3a8f774c9b577bbf4c58f4e9",
       "type": "library",
-      "version": "4.3.6"
+      "version": "4.3.7"
     },
     {
       "description": "Dark (or even Mica!) title bar for Lite XL",
@@ -636,9 +684,9 @@
       "description": "Production and Early-Access OpenJDK Builds, from Oracle.",
       "id": "jdk",
       "mod_version": "3",
-      "remote": "https://github.com/lite-xl/lite-xl-lsp-servers.git:b4e1929f6fea6a21e2706ebfb6cb28c48453357d",
+      "remote": "https://github.com/lite-xl/lite-xl-lsp-servers.git:443a076fe5741dbd3a8f774c9b577bbf4c58f4e9",
       "type": "library",
-      "version": "22.0.1"
+      "version": "24.0.2"
     },
     {
       "description": "Simple *key HUD* for Lite XL",
@@ -727,16 +775,6 @@
       "version": "0.1"
     },
     {
-      "description": "Syntax for [Bazel](https://bazel.build/) build tool files.",
-      "id": "language_bazel",
-      "mod_version": "3",
-      "path": "plugins/language_bazel.lua",
-      "tags": [
-        "language"
-      ],
-      "version": "0.1"
-    },
-    {
       "description": "Syntax for [Bend](https://higherorderco.com/) programming language files.",
       "id": "language_bend",
       "mod_version": "3",
@@ -814,7 +852,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.1.1"
     },
     {
       "description": "Syntax for the [Carbon programming language](https://github.com/carbon-language/carbon-lang).",
@@ -844,7 +882,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.2"
+      "version": "0.2.1"
     },
     {
       "description": "Syntax for [Containerfile](https://github.com/containers/common/blob/main/docs/Containerfile.5.md)/[Dockerfile](https://docs.docker.com/engine/reference/builder/)",
@@ -970,7 +1008,7 @@
       "description": "Syntax for the [env](https://hexdocs.pm/dotenvy/dotenv-file-format.html) (dotenv) files",
       "id": "language_env",
       "mod_version": "3",
-      "remote": "https://github.com/anthonyaxenov/lite-xl-env-syntax:89a4274af6a786963930d7a8fb542dfe61daa801",
+      "path": "plugins/language_env.lua",
       "tags": [
         "language"
       ],
@@ -984,7 +1022,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.1.1"
     },
     {
       "description": "Syntax for the [fe](https://github.com/rxi/fe) programming language",
@@ -1024,7 +1062,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.1.1"
     },
     {
       "description": "Syntax for the [GABC](https://gregorio-project.github.io/gabc) music typesetting language",
@@ -1074,7 +1112,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.1.1"
     },
     {
       "description": "Syntax for the [GraphQL](https://graphql.org/) query language, and server-side runtime for executing queries using a type system.",
@@ -1104,7 +1142,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.2"
+      "version": "0.2.1"
     },
     {
       "description": "Syntax for the [Hare](https://harelang.org) programming language",
@@ -1154,17 +1192,17 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.1.1"
     },
     {
       "description": "Syntax for [.gitignore](https://git-scm.com/docs/gitignore), [.dockerignore](https://docs.docker.com/engine/reference/builder/#dockerignore-file) and some other `.*ignore` files",
       "id": "language_ignore",
       "mod_version": "3",
-      "remote": "https://github.com/anthonyaxenov/lite-xl-ignore-syntax:3a9a5e0ae03b82358473da5d1c6012944d65ea95",
+      "path": "plugins/language_ignore.lua",
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.1.1"
     },
     {
       "description": "Syntax for [ini](https://en.wikipedia.org/wiki/INI_file) files",
@@ -1174,7 +1212,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1.1"
+      "version": "0.1.3"
     },
     {
       "description": "Syntax for the [Java](https://en.wikipedia.org/wiki/Java_\\(programming_language\\)) programming language",
@@ -1285,7 +1323,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the [Lox](http://craftinginterpreters.com/the-lox-language.html) programming language, featured in the book '[Crafting Interpreters](http://craftinginterpreters.com/)'.",
@@ -1305,7 +1343,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.1.1"
     },
     {
       "description": "Syntax for [MARTe2](https://vcis.f4e.europa.eu/marte2-docs/master/html/index.html) configuration language",
@@ -1325,7 +1363,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.1.1"
     },
     {
       "description": "Syntax for the [MiniScript](https://miniscript.org) programming language",
@@ -1415,7 +1453,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the [OpenSCAD](https://openscad.org/) programming language",
@@ -1465,7 +1503,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.1.1"
     },
     {
       "description": "Syntax for [PO](https://www.gnu.org/software/gettext/manual/html_node/PO-Files.html) translation files",
@@ -1505,7 +1543,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.1.1"
     },
     {
       "description": "Syntax for [R](https://www.r-project.org/) scripting language",
@@ -1556,7 +1594,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.1.1"
     },
     {
       "description": "Syntax for the [Rust](https://rust-lang.org/) programming language",
@@ -1606,7 +1644,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.2"
+      "version": "0.2.3"
     },
     {
       "description": "Syntax for ssh & sshd config files",
@@ -1616,7 +1654,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.1.1"
     },
     {
       "description": "Syntax for PLC Structured Text IEC 61131-3 standard.",
@@ -1629,10 +1667,33 @@
       "version": "0.2"
     },
     {
+      "description": "Syntax for [Bazel](https://bazel.build/) build tool files.",
+      "id": "language_starlark",
+      "mod_version": "3",
+      "path": "plugins/language_starlark.lua",
+      "replaces": [
+        "language_bazel"
+      ],
+      "tags": [
+        "language"
+      ],
+      "version": "0.2"
+    },
+    {
       "description": "Syntax for the [Uxntal](https://wiki.xxiivv.com/site/uxntal) assembly language",
       "id": "language_tal",
       "mod_version": "3",
       "path": "plugins/language_tal.lua",
+      "tags": [
+        "language"
+      ],
+      "version": "0.1"
+    },
+    {
+      "description": "Syntax for the [Tau](https://github.com/NicoNex/tau) programming language",
+      "id": "language_tau",
+      "mod_version": "3",
+      "path": "plugins/language_tau.lua",
       "tags": [
         "language"
       ],
@@ -1759,6 +1820,17 @@
       "version": "0.1"
     },
     {
+      "checksum": "9694b88c585d35ad37cdcd4278839710e9c3c64d8420538862213b56cd032911",
+      "description": "Syntax for the [Yuescript](https://yuescript.org/) programming language",
+      "id": "language_yuescript",
+      "mod_version": "3",
+      "tags": [
+        "language"
+      ],
+      "url": "https://codeberg.org/pgmtx/lite-plugin-yuescript/raw/commit/0b0a68c8a2066b8270b2e85d94711c2eb033410e/language_yuescript.lua",
+      "version": "0.1"
+    },
+    {
       "description": "Syntax for the [Zig](https://ziglang.org/) programming language",
       "id": "language_zig",
       "mod_version": "3",
@@ -1766,7 +1838,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Automatically inserts indentation and closing bracket/text after newline",
@@ -1812,11 +1884,11 @@
       "id": "lsp",
       "mod_version": "3",
       "name": "Language Server Protocol",
-      "remote": "https://github.com/lite-xl/lite-xl-lsp.git:ed8345488ee97d3ee99605025303a40ec301a513",
+      "remote": "https://github.com/lite-xl/lite-xl-lsp.git:122e3f09dbf811fe94618fe5d048950103a19612",
       "tags": [
         "language server protocol"
       ],
-      "version": "0.8"
+      "version": "0.10"
     },
     {
       "description": "Completion menu kind/type icons for Lite XL LSP",
@@ -1829,15 +1901,15 @@
       "description": "Automatic configuration/binary download for LSP completion for C/C++ with clangd.",
       "id": "lsp_c",
       "mod_version": "3",
-      "remote": "https://github.com/lite-xl/lite-xl-lsp-servers.git:b4e1929f6fea6a21e2706ebfb6cb28c48453357d",
-      "version": "18.1.3"
+      "remote": "https://github.com/lite-xl/lite-xl-lsp-servers.git:443a076fe5741dbd3a8f774c9b577bbf4c58f4e9",
+      "version": "20.1.8"
     },
     {
       "description": "Automatic configuration/binary download for LSP completion for clojure with clojure-lsp.",
       "id": "lsp_clojure",
       "mod_version": "3",
-      "remote": "https://github.com/lite-xl/lite-xl-lsp-servers.git:b4e1929f6fea6a21e2706ebfb6cb28c48453357d",
-      "version": "2024.04.22"
+      "remote": "https://github.com/lite-xl/lite-xl-lsp-servers.git:443a076fe5741dbd3a8f774c9b577bbf4c58f4e9",
+      "version": "2025.06.13"
     },
     {
       "description": "Automatic configuration/binary download for LSP completion for D with serve_d.",
@@ -1850,43 +1922,50 @@
       "description": "Automatic configuration/binary download for LSP completion for Emmet with emmet-language-server.",
       "id": "lsp_emmet",
       "mod_version": "3",
-      "remote": "https://github.com/lite-xl/lite-xl-lsp-servers:89efc5642cb9abcd9023c8e5ef3dba85b399884e",
-      "version": "2.5.0"
+      "remote": "https://github.com/lite-xl/lite-xl-lsp-servers.git:443a076fe5741dbd3a8f774c9b577bbf4c58f4e9",
+      "version": "2.7.0"
+    },
+    {
+      "description": "Automatic configuration/binary download for LSP completion for Go with gopls.",
+      "id": "lsp_go",
+      "mod_version": "3",
+      "remote": "https://github.com/lite-xl/lite-xl-lsp-servers.git:443a076fe5741dbd3a8f774c9b577bbf4c58f4e9",
+      "version": "0.19.1"
     },
     {
       "description": "Automatic configuration/binary download for LSP completion for Haxe with haxe-language-server.",
       "id": "lsp_haxe",
       "mod_version": "3",
-      "remote": "https://github.com/lite-xl/lite-xl-lsp-servers:e6ff9c7e14ccb16c919ba4731666ff491a1c3fb3",
-      "version": "2.32.2"
+      "remote": "https://github.com/lite-xl/lite-xl-lsp-servers.git:aae96e435bf34e890c5945638e7ba05fab4abfe5",
+      "version": "2.34.1"
     },
     {
       "description": "LSP support for JSON via vscode-json-languageserver with [additional patches](https://github.com/lite-xl/lite-xl-lsp-servers/tree/latest/patches/vscode-json-languageserver) for increased functionality.",
       "id": "lsp_json",
       "mod_version": "3",
-      "remote": "https://github.com/lite-xl/lite-xl-lsp-servers.git:752ec6e3b9280425a5190ec69cf1b8bc6432136c",
-      "version": "1.91.1.0.1"
+      "remote": "https://github.com/lite-xl/lite-xl-lsp-servers.git:443a076fe5741dbd3a8f774c9b577bbf4c58f4e9",
+      "version": "1.102.3.0.2"
     },
     {
       "description": "Automatic configuration/binary download for LSP completion for Lua with lua-language-server (sumneko).",
       "id": "lsp_lua",
       "mod_version": "3",
-      "remote": "https://github.com/lite-xl/lite-xl-lsp-servers.git:752ec6e3b9280425a5190ec69cf1b8bc6432136c",
-      "version": "3.9.3"
+      "remote": "https://github.com/lite-xl/lite-xl-lsp-servers.git:1c37fdb0986e2da7051fd474d313fd162f62925b",
+      "version": "3.19.1"
     },
     {
       "description": "Automatic configuration/binary download for LSP completion for Java with jdtls.",
       "id": "lsp_java",
       "mod_version": "3",
-      "remote": "https://github.com/lite-xl/lite-xl-lsp-servers.git:752ec6e3b9280425a5190ec69cf1b8bc6432136c",
-      "version": "1.37.0"
+      "remote": "https://github.com/lite-xl/lite-xl-lsp-servers.git:443a076fe5741dbd3a8f774c9b577bbf4c58f4e9",
+      "version": "1.49.0"
     },
     {
       "description": "Automatic configuration/binary download for LSP completion for Python with Pyright.",
       "id": "lsp_python",
       "mod_version": "3",
-      "remote": "https://github.com/lite-xl/lite-xl-lsp-servers.git:752ec6e3b9280425a5190ec69cf1b8bc6432136c",
-      "version": "1.1.373"
+      "remote": "https://github.com/lite-xl/lite-xl-lsp-servers.git:443a076fe5741dbd3a8f774c9b577bbf4c58f4e9",
+      "version": "1.1.403"
     },
     {
       "description": "Automatic configuration/binary download for LSP linting for Javascript with quick-lint-js.",
@@ -1899,22 +1978,29 @@
       "description": "Automatic configuration/binary download for LSP completion for Rust with rust-analyzer.",
       "id": "lsp_rust",
       "mod_version": "3",
-      "remote": "https://github.com/lite-xl/lite-xl-lsp-servers.git:752ec6e3b9280425a5190ec69cf1b8bc6432136c",
-      "version": "20240715"
+      "remote": "https://github.com/lite-xl/lite-xl-lsp-servers.git:443a076fe5741dbd3a8f774c9b577bbf4c58f4e9",
+      "version": "20250804"
+    },
+    {
+      "description": "Automatic configuration/binary download for LSP completion for SQL with sqls.",
+      "id": "lsp_sql",
+      "mod_version": "3",
+      "remote": "https://github.com/lite-xl/lite-xl-lsp-servers.git:1c37fdb0986e2da7051fd474d313fd162f62925b",
+      "version": "0.2.48"
     },
     {
       "description": "Automatic configuration/binary download for LSP completion for TeX with texlab.",
       "id": "lsp_tex",
       "mod_version": "3",
-      "remote": "https://github.com/lite-xl/lite-xl-lsp-servers.git:752ec6e3b9280425a5190ec69cf1b8bc6432136c",
-      "version": "5.19.0"
+      "remote": "https://github.com/lite-xl/lite-xl-lsp-servers.git:443a076fe5741dbd3a8f774c9b577bbf4c58f4e9",
+      "version": "5.23.1"
     },
     {
       "description": "Automatic configuration/binary download for LSP completion for Typescript and Javascript with typescript-language-server.",
       "id": "lsp_typescript",
       "mod_version": "3",
-      "remote": "https://github.com/lite-xl/lite-xl-lsp-servers:89efc5642cb9abcd9023c8e5ef3dba85b399884e",
-      "version": "4.3.3"
+      "remote": "https://github.com/lite-xl/lite-xl-lsp-servers.git:a1d66e32f0b4ac1066fcf7376d3c018871988b90",
+      "version": "4.3.4"
     },
     {
       "description": "Adds LSP snippets support to the snippets plugin",
@@ -1927,15 +2013,15 @@
       "description": "LSP support for YAML via yaml-language-server.",
       "id": "lsp_yaml",
       "mod_version": "3",
-      "remote": "https://github.com/lite-xl/lite-xl-lsp-servers.git:752ec6e3b9280425a5190ec69cf1b8bc6432136c",
-      "version": "1.15.0"
+      "remote": "https://github.com/lite-xl/lite-xl-lsp-servers.git:443a076fe5741dbd3a8f774c9b577bbf4c58f4e9",
+      "version": "1.18.0"
     },
     {
       "description": "Automatic configuration/binary download for LSP completion for Zig via zls.",
       "id": "lsp_zig",
       "mod_version": "3",
-      "remote": "https://github.com/lite-xl/lite-xl-lsp-servers.git:752ec6e3b9280425a5190ec69cf1b8bc6432136c",
-      "version": "0.13.0"
+      "remote": "https://github.com/lite-xl/lite-xl-lsp-servers.git:602bdfa6b1286c50bba3ab6f3aa1c5b2e0fafe27",
+      "version": "0.16.0"
     },
     {
       "description": "Remaps mac modkeys `command/option` to `ctrl/alt`",
@@ -1963,7 +2049,16 @@
       "id": "minimap",
       "mod_version": "3",
       "path": "plugins/minimap.lua",
-      "version": "0.3"
+      "version": "0.4"
+    },
+    {
+      "description": "Fully customizable modal editing for Lite XL",
+      "id": "modal",
+      "mod_version": "3",
+      "name": "modal",
+      "remote": "https://codeberg.org/Mandarancio/lite-modal:cba946509cde63ce97cb80d756219ba335c205b8",
+      "type": "plugin",
+      "version": "0.4.0"
     },
     {
       "description": "Adds a motion-trail to the caret *([gif](https://user-images.githubusercontent.com/3920290/83256814-085ccb00-a1ab-11ea-9e35-e6633cbed1a9.gif))*",
@@ -2002,9 +2097,9 @@
       "description": "Official NodeJs builds.",
       "id": "nodejs",
       "mod_version": "3",
-      "remote": "https://github.com/lite-xl/lite-xl-lsp-servers.git:752ec6e3b9280425a5190ec69cf1b8bc6432136c",
+      "remote": "https://github.com/lite-xl/lite-xl-lsp-servers.git:443a076fe5741dbd3a8f774c9b577bbf4c58f4e9",
       "type": "library",
-      "version": "20.15.1"
+      "version": "22.18.0"
     },
     {
       "dependencies": {
@@ -2285,8 +2380,8 @@
       "description": "An integrated terminal for lite-xl. *([screenshot](https://github.com/adamharrison/lite-xl-terminal/assets/1034518/eb8a72a0-ff61-4b95-b009-364ac2725f70))*",
       "id": "terminal",
       "mod_version": "3",
-      "remote": "https://github.com/adamharrison/lite-xl-terminal.git:875c1efc67d2bbda4b329c35a6a9bcc408617c4d",
-      "version": "1.06"
+      "remote": "https://github.com/adamharrison/lite-xl-terminal.git:e1cd371a42963c1af0241652f62dc6892e9e18d7",
+      "version": "1.10"
     },
     {
       "description": "Allows you to play tetris directly in the editor.",
@@ -2356,9 +2451,9 @@
       "description": "Tree-sitter bindings based on `lua-tree-sitter`",
       "id": "tree_sitter",
       "name": "Tree-sitter",
-      "remote": "https://github.com/Evergreen-lxl/lite-xl-tree-sitter:9463aec4b09f6b9bb4c1f56fb5ab923335f4e554",
+      "remote": "https://github.com/Evergreen-lxl/lite-xl-tree-sitter.git:dd494daf8359a7ed122b6488eafc604f1446ba8e",
       "type": "library",
-      "version": "0.1.1"
+      "version": "0.1.2"
     },
     {
       "description": "Extend Lite XL's treeview menu *([screenshot](https://raw.githubusercontent.com/juliardi/lite-xl-treeview-extender/main/screenshot.png))*",

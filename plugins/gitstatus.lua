@@ -65,14 +65,28 @@ local git = {
 
 local function exec(cmd)
   local proc = process.start(cmd)
-  -- Don't use proc:wait() here - that will freeze the app.
-  -- Instead, rely on the fact that this is only called within
-  -- a coroutine, and yield for a fraction of a second, allowing
-  -- other stuff to happen while we wait for the process to complete.
+  local chunks = {}
+
+  -- Read stdout incrementally to avoid truncating output
+  -- or blocking the child process when its pipe fills up.
+  -- Yield between reads to keep the editor responsive.
+  while true do
+    local chunk = proc:read_stdout()
+    if chunk == nil then
+      break
+    end
+    if chunk ~= "" then
+      chunks[#chunks + 1] = chunk
+    end
+    coroutine.yield(chunk == "" and 0.1 or 0)
+  end
+
+  -- Ensure the process has exited after reading its output.
   while proc:running() do
     coroutine.yield(0.1)
   end
-  return proc:read_stdout() or ""
+
+  return table.concat(chunks)
 end
 
 
