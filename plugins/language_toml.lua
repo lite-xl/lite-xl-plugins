@@ -17,6 +17,7 @@ syntax.add {
 
     { pattern = "[%w_%.%-]+%s*%f[=]",                 type = "function" },
 
+    { pattern = "^%s*%[%[.-%]%]",                     type = "keyword"  },
     { pattern = {"^%s*%[", "%]"},                     type = "keyword"  },
 
     { pattern = "0x[%x_]+",                           type = "number"   },
