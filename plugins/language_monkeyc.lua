@@ -9,6 +9,7 @@ syntax.add {
   name = "MonkeyC",
   files = { "%.mc$", "%.mciq$" },
   comment = "//",
+  block_comment = { "/*", "*/" },
   patterns = {
     { pattern = "//.*",                                           type = "comment"  },
     { pattern = { "/%*", "%*/" },                                 type = "comment"  },
@@ -18,7 +19,7 @@ syntax.add {
     { pattern = "-?%.?%d+",                                       type = "number"   },
     { pattern = "[%+%-=/%*%^%%<>!~|&]",                           type = "operator" },
     { pattern = "[%a_][%w_]*%f[(]",                               type = "function" },
-    { regex   = "[A-Z][A-Z_]+",                                   type = "keyword2" },
+    { pattern = "[A-Z][A-Z_]+",                                   type = "keyword2" },
     { pattern = "[%a_][%w_]*",                                    type = "symbol"   },
   },
   symbols = {
@@ -57,24 +58,6 @@ syntax.add {
     ["true"]         = "literal",
     ["false"]        = "literal",
     ["null"]         = "literal",
-
-    -- operators
-    ["+"]            = "operator",
-    ["-"]            = "operator",
-    ["*"]            = "operator",
-    ["/"]            = "operator",
-    ["%"]            = "operator",
-    ["++"]           = "operator",
-    ["--"]           = "operator",
-    ["=="]           = "operator",
-    ["!="]           = "operator",
-    [">"]            = "operator",
-    ["<"]            = "operator",
-    [">="]           = "operator",
-    ["<="]           = "operator",
-    ["&&"]           = "operator",
-    ["||"]           = "operator",
-    ["!"]            = "operator"
   }
 }
 
